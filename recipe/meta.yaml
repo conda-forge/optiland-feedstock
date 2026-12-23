@@ -1,5 +1,5 @@
 {% set name = "optiland" %}
-{% set version = "0.7.0" %}
+{% set version = "0.7.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/optiland-{{ version }}.tar.gz
-  sha256: 854246bde4e87ab7e6290346a087033bee7f2d120b6224812ee08f1e6626522d
+  sha256: 250ec74761007428870f5bcc09d0bcf6a8fed88374abd316e17d5b2ee5feb13b
 
 build:
   entry_points:
